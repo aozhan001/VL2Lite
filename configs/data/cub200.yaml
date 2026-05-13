@@ -1,0 +1,10 @@
+defaults:
+  - imagefolder
+  - _self_
+name: cub200
+root: ${paths.data_dir}/CUB_200_2011
+use_synthetic: false
+num_classes: 200
+class_names: null
+batch_size: 256
+# TODO: Add official CUB-200-2011 metadata split parser.

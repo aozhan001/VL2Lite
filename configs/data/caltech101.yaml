@@ -1,0 +1,10 @@
+defaults:
+  - imagefolder
+  - _self_
+name: caltech101
+root: ${paths.data_dir}/caltech-101
+use_synthetic: false
+num_classes: 101
+class_names: null
+batch_size: 256
+# TODO: Add official Caltech-101 split parser.

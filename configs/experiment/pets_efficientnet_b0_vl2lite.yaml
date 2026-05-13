@@ -1,0 +1,6 @@
+defaults:
+  - override /data: oxford_pet
+  - override /model@student: student_efficientnet_b0
+  - override /loss: vl2lite
+  - _self_
+task_name: pets_efficientnet_b0_vl2lite

@@ -1,0 +1,9 @@
+name: openclip
+mock: false
+model_name: ViT-L-14
+pretrained: laion2b_s32b_b82k
+feature_dim: null
+normalize: true
+cache_text_features: true
+# Paper note: VL2Lite reports using ViT-Large/OpenCLIP teacher for Swin-Tiny-style transformer students.
+# TODO: Verify exact OpenCLIP checkpoint and feature dimension before paper-table reproduction.

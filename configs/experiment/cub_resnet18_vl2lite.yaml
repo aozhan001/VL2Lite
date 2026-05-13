@@ -1,0 +1,6 @@
+defaults:
+  - override /data: cub200
+  - override /model@student: student_resnet18
+  - override /loss: vl2lite
+  - _self_
+task_name: cub_resnet18_vl2lite

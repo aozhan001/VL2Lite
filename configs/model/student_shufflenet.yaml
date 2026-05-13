@@ -1,0 +1,7 @@
+name: shufflenet_v2
+model_name: shufflenet_v2_x1_0
+pretrained: true
+num_classes: ${data.num_classes}
+drop_rate: 0.0
+global_pool: avg
+in_chans: 3

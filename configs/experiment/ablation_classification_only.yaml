@@ -1,0 +1,4 @@
+defaults:
+  - override /loss: classification_only
+  - _self_
+task_name: ablation_classification_only

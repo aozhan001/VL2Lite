@@ -1,0 +1,7 @@
+name: swin_tiny
+model_name: swin_tiny_patch4_window7_224
+pretrained: true
+num_classes: ${data.num_classes}
+drop_rate: 0.0
+global_pool: avg
+in_chans: 3

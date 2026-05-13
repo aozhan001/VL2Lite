@@ -1,0 +1,8 @@
+name: openclip
+mock: false
+model_name: convnext_xxlarge
+pretrained: laion2b_s34b_b82k_augreg_soup
+feature_dim: 1024
+normalize: true
+cache_text_features: true
+# Paper note: ConvNeXt-XXLarge/OpenCLIP with 1024-dim features is reported for CNN students.

@@ -1,0 +1,10 @@
+defaults:
+  - imagefolder
+  - _self_
+name: stanford_cars
+root: ${paths.data_dir}/stanford-cars
+use_synthetic: false
+num_classes: 196
+class_names: null
+batch_size: 256
+# TODO: Add Stanford Cars official split parser.

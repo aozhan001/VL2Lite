@@ -1,0 +1,10 @@
+name: openclip
+mock: true
+model_name: convnext_xxlarge
+pretrained: laion2b_s34b_b82k_augreg_soup
+feature_dim: 1024
+normalize: true
+cache_text_features: true
+# Paper note: ConvNeXt-XXLarge/OpenCLIP with 1024-dim features is reported for CNN students.
+# Set mock=false for real reproduction runs. Set feature_dim=null to infer from OpenCLIP attributes.
+# TODO: For Swin-Tiny, paper reports using ViT-Large for architectural compatibility.

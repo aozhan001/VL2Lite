@@ -1,0 +1,12 @@
+defaults:
+  - vl2lite
+  - _self_
+name: no_visual_kd
+visual_kd:
+  enabled: false
+weights:
+  dynamic: true
+  initial_cls: 0.01
+  initial_visual: 0.0
+  initial_text: 0.99
+  final_cls: 0.5

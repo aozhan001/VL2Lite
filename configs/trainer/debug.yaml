@@ -1,0 +1,19 @@
+defaults:
+  - default
+  - _self_
+lightning:
+  accelerator: cpu
+  devices: 1
+  max_epochs: 1
+  precision: 32
+  log_every_n_steps: 1
+  enable_checkpointing: false
+  limit_train_batches: 2
+  limit_val_batches: 1
+  deterministic: true
+optimizer:
+  name: adamw
+  lr: 0.001
+  weight_decay: 0.0
+scheduler:
+  name: none

@@ -1,0 +1,19 @@
+defaults:
+  - default
+  - _self_
+lightning:
+  accelerator: gpu
+  devices: 1
+  max_epochs: 100
+  precision: 16-mixed
+  log_every_n_steps: 20
+  enable_checkpointing: true
+optimizer:
+  name: sgd
+  lr: 0.03
+  weight_decay: 0.0001
+  momentum: 0.9
+scheduler:
+  name: cosine
+  warmup_epochs: 0
+  min_lr: 0.0

@@ -1,0 +1,20 @@
+name: imagefolder
+root: ${paths.data_dir}/imagefolder
+use_synthetic: true
+num_classes: 3
+class_names: null
+image_size: 224
+batch_size: 8
+num_workers: 0
+pin_memory: false
+train_val_test_split: [0.8, 0.1, 0.1]
+seed: ${seed}
+synthetic:
+  train_size: 16
+  val_size: 8
+  test_size: 8
+transforms:
+  mean: [0.485, 0.456, 0.406]
+  std: [0.229, 0.224, 0.225]
+  resize_size: 256
+  horizontal_flip_prob: 0.5

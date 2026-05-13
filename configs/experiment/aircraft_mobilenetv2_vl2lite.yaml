@@ -1,0 +1,6 @@
+defaults:
+  - override /data: fgvc_aircraft
+  - override /model@student: student_mobilenetv2
+  - override /loss: vl2lite
+  - _self_
+task_name: aircraft_mobilenetv2_vl2lite

@@ -1,0 +1,10 @@
+defaults:
+  - imagefolder
+  - _self_
+name: stanford_dogs
+root: ${paths.data_dir}/stanford-dogs
+use_synthetic: false
+num_classes: 120
+class_names: null
+batch_size: 256
+# TODO: Add official Stanford Dogs split parser.

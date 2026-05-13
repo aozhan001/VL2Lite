@@ -1,0 +1,10 @@
+defaults:
+  - imagefolder
+  - _self_
+name: dtd
+root: ${paths.data_dir}/dtd
+use_synthetic: false
+num_classes: 47
+class_names: null
+batch_size: 256
+# TODO: Add DTD official split parser.

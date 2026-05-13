@@ -1,0 +1,10 @@
+defaults:
+  - imagefolder
+  - _self_
+name: caltech256
+root: ${paths.data_dir}/caltech-256
+use_synthetic: false
+num_classes: 256
+class_names: null
+batch_size: 256
+# TODO: Add official Caltech-256 split parser.

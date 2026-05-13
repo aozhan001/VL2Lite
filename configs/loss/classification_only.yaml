@@ -1,0 +1,14 @@
+defaults:
+  - vl2lite
+  - _self_
+name: classification_only
+visual_kd:
+  enabled: false
+text_kd:
+  enabled: false
+weights:
+  dynamic: false
+  initial_cls: 1.0
+  initial_visual: 0.0
+  initial_text: 0.0
+  final_cls: 1.0

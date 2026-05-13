@@ -1,0 +1,25 @@
+defaults:
+  - paths
+  - data: imagefolder
+  - model@teacher: teacher_openclip
+  - model@student: student_tiny_cnn
+  - loss: vl2lite
+  - trainer: default
+  - optional experiment: null
+  - _self_
+
+seed: 42
+task_name: vl2lite
+checkpoint: null
+
+prompts:
+  templates:
+    - "a photo of a {class_name}"
+    - "a photo of the {class_name}"
+    - "a close-up photo of a {class_name}"
+
+hydra:
+  run:
+    dir: ${paths.output_dir}/${now:%Y-%m-%d}/${now:%H-%M-%S}
+  job:
+    chdir: false

@@ -1,0 +1,4 @@
+defaults:
+  - override /loss: no_text_kd
+  - _self_
+task_name: ablation_no_text_kd

@@ -1,0 +1,4 @@
+defaults:
+  - override /loss: vl2lite
+  - _self_
+task_name: ablation_full_vl2lite

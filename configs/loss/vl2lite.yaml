@@ -1,0 +1,20 @@
+name: vl2lite
+classification:
+  label_smoothing: 0.0
+visual_kd:
+  enabled: true
+  reduction: mean
+text_kd:
+  enabled: true
+  temperature: 2.0
+weights:
+  dynamic: true
+  initial_cls: 0.01
+  initial_visual: 0.495
+  initial_text: 0.495
+  final_cls: 0.5
+condensation:
+  hidden_dim: 512
+  num_layers: 2
+  activation: relu
+  dropout: 0.0

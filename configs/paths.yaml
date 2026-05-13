@@ -1,0 +1,6 @@
+# @package paths
+project_root: ${hydra:runtime.cwd}
+data_dir: ${paths.project_root}/data
+output_dir: ${paths.project_root}/outputs
+checkpoint_dir: ${paths.output_dir}/checkpoints
+log_dir: ${paths.output_dir}/logs
